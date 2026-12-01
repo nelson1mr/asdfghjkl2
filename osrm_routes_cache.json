@@ -5351,5 +5351,14 @@
     "duration_min": 371,
     "distance_km": 384.56,
     "updated_at": "2026-11-18T01:01:19.597970+00:00"
+  },
+  "-16.8418,-64.8031->-17.0399,-64.8674": {
+    "station_id": 1780,
+    "station_name": "IVIRGARZAMA - YPFB",
+    "department": "cochabamba",
+    "polyline": "tjxeB|vojKz@wLrS`g@zhCthB`y@jVhqTgk@|nFjqBvi@r{@zLthAfVnA@nm@hJmB",
+    "duration_min": 27,
+    "distance_km": 26.28,
+    "updated_at": "2026-12-01T01:16:23.089384+00:00"
   }
 }
